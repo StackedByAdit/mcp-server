@@ -1,5 +1,7 @@
 # Order Investigation MCP Server
 
+![Order Investigation MCP Server cover showing a mock backorder diagnosis](docs/images/project-mcp-server.webp)
+
 An AI-native operations tool that enables e-commerce support and ops teams to independently investigate, diagnose, and escalate stuck customer orders without needing engineering intervention.
 
 ## Hosted MCP Endpoint
